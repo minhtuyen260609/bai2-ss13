@@ -1,0 +1,21 @@
+@Id dùng để xác định khóa chính (Primary Key) của một Entity trong Hibernate.
+
+Lý do bắt buộc:
+    Định danh duy nhất:
+    Mỗi entity phải có một giá trị duy nhất để phân biệt với entity khác.
+Thực hiện CRUD:
+ Hibernate sử dụng @Id để:
+    truy vấn (select)
+    cập nhật (update)
+    xóa (delete)
+Quản lý trạng thái đối tượng:
+    Hibernate cần @Id để theo dõi vòng đời của entity trong session.
+Cơ chế cache:
+    ID giúp Hibernate nhận diện và tránh load trùng dữ liệu.
+
+No identifier specified for entity
+2. Cách cấu hình tên bảng khác tên Class
+Hibernate cho phép ánh xạ tên bảng khác với tên class bằng annotation.
+
+Cách thực hiện:
+Sử dụng @Table(name = "...")
